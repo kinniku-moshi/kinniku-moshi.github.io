@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>筋肉模試 筋トレ偏差値診断</title>
+<meta name="claude:search" content="筋トレ偏差値を出すネタ診断。ベンチプレスの重さか腕立ての回数を入れると、模試の成績表の形で偏差値、称号、合格判定が出る。結果の画像を保存したり、Xに貼ったりできる。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ベンチか腕立てを入れるだけ。30秒で筋トレ偏差値と称号が出るネタ診断です。">
+<meta property="og:title" content="筋肉模試 筋トレ偏差値診断"><meta property="og:description" content="ベンチか腕立てを入れるだけ。30秒で偏差値と称号が出ます。">
+<meta property="og:image" content="https://kinniku-moshi.github.io/og/top.jpg"><meta property="og:url" content="https://kinniku-moshi.github.io/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#ff4b1f"><link rel="stylesheet" href="style.css"></head><body>
+<main id="start">
+  <section class="hero"><p id="from" hidden></p><h1>筋肉模試</h1><p class="lead">ベンチか腕立てを入れるだけ。<br>30秒で筋トレ偏差値が出ます。</p>
+    <div class="duo"><img src="img/b0.webp" alt="つまようじみたいに細いレン" class="thin"><img src="img/b19.webp" alt="画面からはみ出すほど大きいルイ" class="big"></div></section>
+  <form id="form" novalidate>
+    <fieldset><legend>性別</legend><div class="pick"><label><input type="radio" name="sex" value="m" checked><span>男性</span></label><label><input type="radio" name="sex" value="f"><span>女性</span></label></div></fieldset>
+    <fieldset><legend>どっちで受ける？</legend><div class="pick"><label><input type="radio" name="lift" value="push" checked><span>腕立て</span></label><label><input type="radio" name="lift" value="bench"><span>ベンチプレス</span></label></div></fieldset>
+    <div id="push"><label class="f" for="pushreps">続けてできる回数<span class="in"><input id="pushreps" inputmode="numeric" autocomplete="off" placeholder="15"><b>回</b></span></label><p class="note" id="knee" hidden>膝つきの回数でOKです</p></div>
+    <div id="bench" hidden><label class="f" for="weight">体重<span class="in"><input id="weight" inputmode="decimal" autocomplete="off" placeholder="60"><b>kg</b></span></label>
+      <label class="f" for="kg">上げた重さ<span class="in"><input id="kg" inputmode="decimal" autocomplete="off" placeholder="40"><b>kg</b></span></label>
+      <label class="f" for="reps">その重さで何回<span class="in"><input id="reps" inputmode="numeric" autocomplete="off" value="1"><b>回</b></span></label><p class="note">体重は結果の画像に載りません</p></div>
+    <p id="err" role="alert"></p>
+    <button class="go">採点する</button>
+    <p class="note">独自計算のネタ診断です。入れた数字は送信も保存もしません。</p>
+  </form>
+</main>
+<main id="mark" hidden role="status"><p>採点中</p><div class="sheet" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></main>
+<main id="result" hidden>
+  <img id="card" alt="">
+  <div class="side"><p class="nx"><span id="nl">次の称号まで</span><strong id="next"></strong></p>
+  <a id="x" class="btn" target="_blank" rel="noopener" href="https://x.com/">Xに貼る</a>
+  <div class="two"><button id="send" class="btn sub">友達に送る</button><button id="save" class="btn sub">画像を保存</button></div>
+  <p id="msg" role="status"></p>
+  <section class="app"><div><h2 id="rival"></h2><p>毎晩21時に、ライバルと筋トレを比べるアプリ「筋トレライバル」。いま審査中です。</p></div><span><img id="rimg" alt=""></span></section>
+  <button id="again" class="again">もう一度受ける</button></div>
+</main>
+<script>const ROOT='';</script><script src="data.js"></script><script src="calc.js"></script><script src="card.js"></script><script src="app.js"></script>
+</body></html>
